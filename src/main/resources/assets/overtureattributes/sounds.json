@@ -1,0 +1,42 @@
+{
+  "entity.evasion_dodge": {
+    "subtitle": "overtureattributes.subtitles.entity.evasion_dodge",
+    "sounds": [
+      {
+        "name": "entity/player/attack/sweep1",
+        "volume": 0.7,
+        "pitch": 1.4
+      },
+      {
+        "name": "entity/player/attack/sweep2",
+        "volume": 0.7,
+        "pitch": 1.4
+      },
+      {
+        "name": "entity/player/attack/sweep3",
+        "volume": 0.7,
+        "pitch": 1.4
+      },
+      {
+        "name": "entity/player/attack/sweep4",
+        "volume": 0.7,
+        "pitch": 1.4
+      },
+      {
+        "name": "entity/player/attack/sweep5",
+        "volume": 0.7,
+        "pitch": 1.4
+      },
+      {
+        "name": "entity/player/attack/sweep6",
+        "volume": 0.7,
+        "pitch": 1.4
+      },
+      {
+        "name": "entity/player/attack/sweep7",
+        "volume": 0.7,
+        "pitch": 1.4
+      }
+    ]
+  }
+}

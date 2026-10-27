@@ -1,0 +1,20 @@
+{
+  "package": "st.evening.mc.overture.attributes.mixin",
+  "refmap": "mixins.overtureattributes.refmap.json",
+  "required": true,
+  "mixins": [
+    "ArmorPropertiesMixin",
+    "EntityLivingBaseMixin",
+    "EntityPlayerMixin",
+    "FoodStatsMixin",
+    "PlayerCapabilitiesAccessor",
+    "PlayerCapabilitiesMixin",
+    "PotionAccessor"
+  ],
+  "client": [
+    "client.EntityPlayerSPMixin",
+    "client.ItemStackMixin",
+    "client.PotionUtilsMixin",
+    "client.RenderLivingBaseMixin"
+  ]
+}

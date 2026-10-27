@@ -1,0 +1,35 @@
+attribute.name.overtureattributes.damageTaken=Damage Taken
+attribute.name.overtureattributes.damageDealt=Damage Dealt
+attribute.name.overtureattributes.magicDamageTaken=Magic Damage Taken
+attribute.name.overtureattributes.magicDamageDealt=Magic Damage Dealt
+attribute.name.overtureattributes.healingReceived=Healing Received
+attribute.name.overtureattributes.healthRegen=Health Regeneration
+attribute.name.overtureattributes.lifeSteal=Life Steal
+attribute.name.overtureattributes.magicLifeSteal=Magic Life Steal
+attribute.name.overtureattributes.armourPen=Armour Penetration
+attribute.name.overtureattributes.evasionChance=Evasion Chance
+attribute.name.overtureattributes.accuracy=Accuracy
+attribute.name.overtureattributes.iFrames=Immunity Frames
+attribute.name.overtureattributes.buffDuration=Buff Duration
+attribute.name.overtureattributes.debuffDuration=Debuff Duration
+attribute.name.overtureattributes.critChance=Critical Hit Chance
+attribute.name.overtureattributes.critDamage=Critical Hit Damage
+attribute.name.overtureattributes.exhaustion=Exhaustion
+attribute.name.overtureattributes.xpGained=Experience Gained
+attribute.name.overtureattributes.flightSpeed=Flight Speed
+
+overtureattributes.subtitles.entity.evasion_dodge=Attack dodged
+
+overtureattributes.commands.generic.invalidUuid=Not a valid UUID: %s
+overtureattributes.commands.generic.notLiving=Not a living entity!
+overtureattributes.commands.generic.noSuchAttribute=No such attribute for target entity: %s
+overtureattributes.commands.generic.noSuchModifier=No such attribute modifier: %s
+overtureattributes.commands.generic.badModifierOperation=Not a valid attribute modifier operation: %s
+overtureattributes.commands.addmod.usage=/overtureattributes-addmod <entity> <attribute> <UUID> <name> <amount> <operation> [persist]
+overtureattributes.commands.addmod.success=Added attribute modifier: %s
+overtureattributes.commands.addmod.success.replaced=Replaced attribute modifier: %s
+overtureattributes.commands.removemod.usage=/overtureattributes-removemod <entity> <attribute> <UUID>
+overtureattributes.commands.removemod.success=Removed attribute modifier: %s
+overtureattributes.commands.listmods.usage=/overtureattributes-listmods <entity> <attribute>
+overtureattributes.commands.listmods.entry=%s (%s) - %s (op %s)
+overtureattributes.commands.listmods.empty=Entity has no modifiers for attribute: %s

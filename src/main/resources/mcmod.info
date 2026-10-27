@@ -1,0 +1,17 @@
+[
+  {
+    "modid": "${modId}",
+    "name": "Overture Attributes",
+    "description": "A collection of useful mob attributes.",
+    "version": "${modVersion}",
+    "mcversion": "${mcVersion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["phantamanta44"],
+    "logoFile": "assets/${modId}/logo.png",
+    "screenshots": [],
+    "useDependencyInformation": true,
+    "dependencies": ["prelude"],
+    "requiredMods": ["prelude"]
+  }
+]
